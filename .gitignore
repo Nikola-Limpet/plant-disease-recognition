@@ -1,0 +1,75 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files (large files)
+data/raw/
+data/processed/
+data/augmented/
+*.zip
+*.tar.gz
+
+# Model files (large files)
+models/saved/*.pth
+models/saved/*.pt
+models/saved/*.h5
+models/saved/*.onnx
+
+# Logs
+logs/
+*.log
+
+# Results
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# API keys and secrets
+*.key
+*.pem
+secrets.json
+credentials.json

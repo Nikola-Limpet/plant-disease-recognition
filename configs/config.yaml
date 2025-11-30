@@ -1,0 +1,84 @@
+# Configuration for Plant Disease Recognition System
+
+# Dataset settings
+dataset:
+  name: "PlantVillage"
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+  augmented_path: "data/augmented"
+  image_size: 224  # Standard input size for most pretrained models
+  num_classes: 15  # This subset has 15 categories (Pepper, Potato, Tomato)
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  random_seed: 42
+
+# Data augmentation settings
+augmentation:
+  enabled: true
+  rotation_range: 40
+  width_shift_range: 0.2
+  height_shift_range: 0.2
+  horizontal_flip: true
+  vertical_flip: false
+  zoom_range: 0.2
+  brightness_range: [0.8, 1.2]
+
+# Baseline CNN settings
+baseline_cnn:
+  conv_layers: 3
+  filters: [32, 64, 128]
+  kernel_size: 3
+  pool_size: 2
+  dense_units: [256, 128]
+  dropout_rate: 0.5
+  activation: "relu"
+
+# Transfer learning settings
+transfer_learning:
+  models:
+    - name: "resnet50"
+      pretrained: true
+      freeze_base: true
+      fine_tune_layers: 20
+    - name: "mobilenetv2"
+      pretrained: true
+      freeze_base: true
+      fine_tune_layers: 30
+    - name: "efficientnetb0"
+      pretrained: true
+      freeze_base: true
+      fine_tune_layers: 20
+
+# Training settings
+training:
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.001
+  optimizer: "adam"
+  loss: "categorical_crossentropy"
+  early_stopping:
+    enabled: true
+    patience: 10
+    monitor: "val_loss"
+  lr_scheduler:
+    enabled: true
+    factor: 0.5
+    patience: 5
+    min_lr: 0.00001
+
+# Evaluation metrics
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+  save_confusion_matrix: true
+  save_classification_report: true
+
+# Paths
+paths:
+  checkpoints: "models/saved"
+  logs: "logs"
+  results: "results"
