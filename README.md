@@ -7,8 +7,8 @@
 An image classification system using CNNs and transfer learning to detect plant diseases from leaf images.
 
 ## Team Members
-- Virakyuth SRUN (Team Leader, Model Training)
-- Petnikola Lim (Prototype Development, Evaluation & Testing)
+- Petnikola Lim(Team Leader, Model Training)
+- Virakyuth SRUN (Prototype Development, Evaluation & Testing)
 - Raksmeidaravid SOKHONN (Dataset Collection & Preprocessing)
 - Sovichey Rim (Literature Review & Documentation)
 
