@@ -1,4 +1,6 @@
 # AI-Powered Plant Disease Recognition System
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/905a901a-10e1-4ad3-9175-9332546a79f3" />
+
 
 ## ITM-390: Machine Learning Final Project
 
